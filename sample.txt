@@ -1,0 +1,5 @@
+This is line 1 of the sample file.
+This is line 2 with some sample text.
+This is line 3 containing more content.
+This is line 4 for testing purposes.
+This is line 5, the final line of this sample.
